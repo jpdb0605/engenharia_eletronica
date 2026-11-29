@@ -33,22 +33,23 @@ cd engenharia_eletronica/Comunicacoes1/TrabalhoSimulacao
 ## Rodando os códigos
 ```bash
 # Tarefa 1: Transmissão Polar + RRC, Critério de Nyquist e DEP (Welch vs. Teoria)
-python t8_tarefa1.py
+python3 t8_tarefa1.py
 
 # Tarefa 2: Resposta em Frequência e Distorção dos Canais Dispersivos
-python t8_tarefa2.py
+python3 t8_tarefa2.py
 
 # Tarefa 3: Equalizadores FIR Zero-Forcing (N = 3, 7, 11)
-python t8_tarefa3.py
+python3 t8_tarefa3.py
 
 # Tarefa 4: Diagramas de Olho, Curvas BER x Eb/N0 e Amplificação de Ruído
-python t8_tarefa4.py
-
+python3 t8_tarefa4.py
+```
+```bash
 # Executar Todas as Tarefas em Sequência (sem abrir janelas gráficas)
-python t8_tarefa1.py --no-show && \
-python t8_tarefa2.py --no-show && \
-python t8_tarefa3.py --no-show && \
-python t8_tarefa4.py --no-show
+python3 t8_tarefa1.py --no-show && \
+python3 t8_tarefa2.py --no-show && \
+python3 t8_tarefa3.py --no-show && \
+python3 t8_tarefa4.py --no-show
 ```
 
 ## Parâmetros Configuráveis (CLI via `argparse`)
@@ -82,11 +83,11 @@ Todos os scripts aceitam argumentos via linha de comando para facilitar testes e
 
 # Exemplos práticos de passagem de parâmetros
 ```bash
-python t8_tarefa1.py --bits-exemplo 100110 --alpha 0.35
+python3 t8_tarefa1.py --bits-exemplo 100110 --alpha 0.35
 
-python t8_tarefa2.py --tau-ts 1.8
+python3 t8_tarefa2.py --tau-ts 1.8
 
-python t8_tarefa3.py --alpha 0.25 --taps 3 9 15
+python3 t8_tarefa3.py --alpha 0.25 --taps 3 9 15
 
-python t8_tarefa4.py --n-taps 5 --ebn0-max 14 --ebn0-olho 16
+python3 t8_tarefa4.py --n-taps 5 --ebn0-max 14 --ebn0-olho 16
 ```
