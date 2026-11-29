@@ -27,7 +27,7 @@ O código utiliza Python 3.10+ e a pilha científica padrão (`numpy`, `scipy` e
 ```bash
 pip install numpy scipy matplotlib
 
-git clone [https://github.com/jpdb0605/engenharia_eletronica.git](https://github.com/jpdb0605/engenharia_eletronica.git)
+git clone https://github.com/jpdb0605/engenharia_eletronica.git
 cd engenharia_eletronica/Comunicacoes1/TrabalhoSimulacao
 ```
 ## Rodando os códigos
