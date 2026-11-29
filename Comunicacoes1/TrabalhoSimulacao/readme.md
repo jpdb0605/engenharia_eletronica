@@ -49,6 +49,7 @@ python t8_tarefa1.py --no-show && \
 python t8_tarefa2.py --no-show && \
 python t8_tarefa3.py --no-show && \
 python t8_tarefa4.py --no-show
+```
 
 ## Parâmetros Configuráveis (CLI via `argparse`)
 
@@ -80,6 +81,7 @@ Todos os scripts aceitam argumentos via linha de comando para facilitar testes e
   * `--saida-olho` / `--saida-ber`: Caminhos de saída para as figuras dos diagramas de olho e das curvas de BER/ruído[cite: 4, 6, 8, 10].
 
 # Exemplos práticos de passagem de parâmetros
+```bash
 python t8_tarefa1.py --bits-exemplo 100110 --alpha 0.35
 
 python t8_tarefa2.py --tau-ts 1.8
