@@ -29,9 +29,9 @@ pip install numpy scipy matplotlib
 
 git clone [https://github.com/jpdb0605/engenharia_eletronica.git](https://github.com/jpdb0605/engenharia_eletronica.git)
 cd engenharia_eletronica/Comunicacoes1/TrabalhoSimulacao
-
+```
 ## Rodando os códigos
-
+```bash
 # Tarefa 1: Transmissão Polar + RRC, Critério de Nyquist e DEP (Welch vs. Teoria)
 python t8_tarefa1.py
 
@@ -87,3 +87,4 @@ python t8_tarefa2.py --tau-ts 1.8
 python t8_tarefa3.py --alpha 0.25 --taps 3 9 15
 
 python t8_tarefa4.py --n-taps 5 --ebn0-max 14 --ebn0-olho 16
+```
